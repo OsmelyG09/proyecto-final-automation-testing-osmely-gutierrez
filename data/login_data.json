@@ -1,0 +1,20 @@
+[
+    {
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "expected_result": "success",
+        "expected_detail": "PRODUCTS"
+    },
+    {
+        "username": "locked_out_user",
+        "password": "secret_sauce",
+        "expected_result": "error",
+        "expected_detail": "Sorry, this user has been locked out"
+    },
+    {
+        "username": "usuario_invalido",
+        "password": "clave_incorrecta",
+        "expected_result": "error",
+        "expected_detail": "Username and password do not match"
+    }
+]

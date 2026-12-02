@@ -51,3 +51,37 @@ proyecto-final-automation-testing-osmely-gutierrez/
 ├── pytest.ini                       # Configuración global de Pytest
 ├── requirements.txt                 # Dependencias del proyecto
 └── README.md
+```
+
+## 4. Instalación y Ejecución
+
+### Requisitos previos
+* Python 3.10+
+* Google Chrome instalado
+* Git
+
+### Instalación
+```bash
+git clone https://github.com/OsmelyG09/proyecto-final-automation-testing-osmely-gutierrez.git
+cd proyecto-final-automation-testing-osmely-gutierrez
+python3 -m venv venv
+source venv/bin/activate        # En Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+### Ejecución de las pruebas
+```bash
+pytest                  # Suite completa (UI + API)
+pytest tests/ui         # Solo pruebas de interfaz
+pytest tests/api        # Solo pruebas de API
+pytest -v               # Salida detallada
+```
+
+### Resultados generados
+* **Reporte HTML:** `reports/reporte.html` (autocontenido, se abre en cualquier navegador).
+* **Logs:** `logs/ejecucion.log`.
+* **Capturas ante fallo:** carpeta `screenshots/`.
+
+### Integración continua
+Cada `push` a la rama `main` ejecuta el pipeline de GitHub Actions
+(`.github/workflows/tests.yml`) y publica el reporte como artefacto `reporte-ejecucion-qa`.
